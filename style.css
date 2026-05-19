@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+  height: 100%;
+  width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color:white;
+    padding: 0px 20px;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 5%;
+    width: 100%;
+}
+
+nav #left-nav{
+    display: flex;
+    gap: 60px;
+}
+
+nav #right-nav{
+    display: flex;
+    gap: 60px;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+}
+
+nav h4{
+    font-size: 1rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+
+main > h1{
+    font-size: 280px;
+    font-weight: 500;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#btm-left{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    bottom: 30%;
+    left: 8%;
+    width: 200px
+}
+
+#btm-left h1{
+    font-size: 1.2rem;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif   ;
+}
+
+#btm-left p{
+    margin-top: 5px;
+    font-size: 0.8rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+footer{
+    display: flex;
+    position: absolute;
+    bottom: 5%;
+    left: 0%;
+    padding: 0px 20px;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer h4{
+    font-size: 1rem;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer a{
+    color: #444;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+#first{
+    position: absolute;
+    height:300px;
+    width: 200px;
+    object-fit: cover;
+    object-position: top;
+    right: 40%;
+    top: 45%;
+}
+
+#second{
+    position: absolute;
+    height:250px;
+    width: 200px;
+    right: 30%;
+    top: 60%;
+    z-index: 999;
+}
+
+#third{
+    position: absolute;
+    height:350px;
+    width: 200px;
+    right: 20%;
+    top: 38%;
+}
